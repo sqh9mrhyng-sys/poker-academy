@@ -1,1 +1,0 @@
-import{_t as e,rt as t}from"./index-_CfTC0Lh.js";var n=(n,r)=>t(e(n.setup,n.actions,r.index),n.heroSeat),r=(e,t)=>({kind:`spot`,view:n(e,t),review:t.review,record:e});export{n,r as t};

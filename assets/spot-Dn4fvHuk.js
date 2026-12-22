@@ -1,0 +1,1 @@
+import{at as e,yt as t}from"./index-BIfaRmUX.js";var n=(n,r)=>e(t(n.setup,n.actions,r.index),n.heroSeat),r=(e,t)=>({kind:`spot`,view:n(e,t),review:t.review,record:e});export{n,r as t};
