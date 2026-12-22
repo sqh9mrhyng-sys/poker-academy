@@ -1,0 +1,1 @@
+import{bt as e,ot as t}from"./index-DSmnoaYZ.js";var n=(n,r)=>t(e(n.setup,n.actions,r.index),n.heroSeat),r=(e,t)=>({kind:`spot`,view:n(e,t),review:t.review,record:e});export{n,r as t};

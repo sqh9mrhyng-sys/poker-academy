@@ -1,1 +1,0 @@
-import{c as e}from"./session-BG76JaIb.js";var t=(t,n)=>{e(n),t(`/training/session`)};export{t};

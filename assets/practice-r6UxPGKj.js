@@ -1,0 +1,1 @@
+import{c as e}from"./session-YW__Su_I.js";var t=(t,n)=>{e(n),t(`/training/session`)};export{t};
